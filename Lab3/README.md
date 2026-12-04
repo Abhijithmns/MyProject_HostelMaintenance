@@ -76,3 +76,9 @@ The system is designed following a **4-Tier Layered and Component Architecture**
 2. Select **Open Existing Diagram** (or go to **File > Open From > Device**).
 3. Select [`architecture_diagram.drawio`](file:///home/abhijith/pes/sem5/lab1_activity1_abhijith_pes1ug24cs252/2-Architectural-Diagram/architecture_diagram.drawio).
 4. To export an image: go to **File > Export as > PNG** (set zoom to 200% or 300% for high resolution).
+
+---
+
+## 4. Justification for the Selected Architecture
+
+The full rationale for the selected architecture is available in [justification.md](justification.md).
